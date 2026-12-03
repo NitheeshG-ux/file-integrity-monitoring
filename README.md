@@ -39,3 +39,7 @@ python main.py
 2. Click **Start Monitoring** to create/load the baseline and watch for changes.
 3. View live logs, listen for voice alerts, and track event counts on the bar graph.
 4. Click **Stop Monitoring** when finished.
+
+## License
+
+This project is licensed under the [MIT License](LICENSE).
